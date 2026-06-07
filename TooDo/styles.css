@@ -1,0 +1,45 @@
+:root {
+  color-scheme: light;
+}
+
+body {
+  min-height: 100vh;
+}
+
+#todo-list .list-group-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#todo-list .task-text {
+  flex: 1;
+  margin: 0 0.75rem;
+}
+
+#todo-list .edit-input {
+  flex: 1;
+  margin: 0 0.75rem;
+}
+
+#todo-list .list-group-item button + button {
+  margin-left: 0.3cm;
+}
+
+#todo-list .list-group-item.draggable-todo {
+  cursor: grab;
+}
+
+#todo-list .list-group-item.dragging {
+  opacity: 0.5;
+}
+
+#todo-list .list-group-item.drag-over {
+  border: 2px dashed #0d6efd;
+  background: rgba(13, 110, 253, 0.08);
+}
+
+.completed .task-text {
+  text-decoration: line-through;
+  opacity: 0.65;
+}
